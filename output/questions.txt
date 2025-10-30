@@ -1,0 +1,69 @@
+What is 5 + 3?
+6
+7
+8
+9
+3
+
+What is 9 - 4?
+3
+5
+6
+4
+2
+
+What is 6 × 7?
+36
+42
+48
+49
+2
+
+What is 20 ÷ 4?
+4
+5
+6
+8
+2
+
+What is the square of 9?
+18
+72
+81
+99
+3
+
+What is the cube of 3?
+9
+18
+27
+36
+3
+
+What is 15 % 4 (remainder)?
+1
+2
+3
+4
+2
+
+What is (2 + 3) × 4?
+20
+14
+10
+16
+2
+
+What is half of 50?
+10
+25
+50
+100
+2
+
+What is 10² (10 raised to power 2)?
+10
+100
+1000
+10000
+2
